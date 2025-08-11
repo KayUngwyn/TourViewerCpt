@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cape Horizon | Special Offers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        
+        .special-card {
+            transition: all 0.3s ease;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        .special-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        
+        .discount-badge {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background-color: #ef4444;
+            color: white;
+            padding: 8px 16px;
+            font-weight: 600;
+            border-bottom-left-radius: 12px;
+        }
+        
+        .offer-tag {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background-color: #3b82f6;
+            color: white;
+            padding: 4px 8px;
+            font-weight: 600;
+            border-radius: 6px;
+            font-size: 0.75rem;
+        }
+        
+        .modal {
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+        
+        .modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .hero-section {
+            background-image: url('Table Mountain Sunrise.jpg');
+            background-size: 100% 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center">
+                <span class="text-xl font-bold text-blue-600">Cape Horizon</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-700 hover:text-blue-600">Home</a>
+            </div>
+            <button class="md:hidden text-gray-700">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section py-20 text-center text-white">
+        
+    </div>
+
+    <!-- Special Offers Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Our Best Deals</h2>
+                <p class="max-w-2xl mx-auto text-gray-600">Discover our handpicked selection of exclusive travel packages designed to make your Cape experience unforgettable.</p>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="filter-btn active bg-blue-600 text-white px-6 py-2 rounded-full font-medium" data-filter="all">All</button>
+                <button class="filter-btn bg-gray-200 hover:bg-gray-300 px-6 py-2 rounded-full font-medium" data-filter="africa">Africa</button>
+                <button class="filter-btn bg-gray-200 hover:bg-gray-300 px-6 py-2 rounded-full font-medium" data-filter="europe">Europe</button>
+                <button class="filter-btn bg-gray-200 hover:bg-gray-300 px-6 py-2 rounded-full font-medium" data-filter="asia">Asia</button>
+                <button class="filter-btn bg-gray-200 hover:bg-gray-300 px-6 py-2 rounded-full font-medium" data-filter="luxury">Luxury</button>
+            </div>
+
+            <!-- Special Offers Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Special 1 -->
+                <div class="special-card bg-white relative" data-category="luxury africa">
+                    <div class="offer-tag">LIMITED TIME</div>
+                    <img src="🏕️ SOUTHERN CAMP VILLAS – LUXURY SAFARI IN KAPAMA PRIVATE GAME RESERVE, SOUTH AFRICA! 🦁__✨ Stay 3 Nights, Pay for 2! ✨__Escape to the untamed beauty of Kapama Private Game Reserve, where luxury meets the.jpg" alt="Luxury safari tent overlooking the Serengeti plains with sunset colors" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Safari Luxury Escape</h3>
+                        <p class="text-gray-600 mb-4">5-day premium safari in Kenya with private guide, gourmet meals and sunset cocktails.</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="line-through text-gray-500">R3,499</span>
+                                <span class="text-2xl font-bold text-red-600 ml-2">R2,799</span>
+                                <span class="block text-sm text-gray-600">Save R700 per couple</span>
+                            </div>
+                            <button class="view-btn bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded" data-id="1">View Details</button>
+                        </div>
+                    </div>
+                    <div class="discount-badge">20% OFF</div>
+                </div>
+
+                <!-- Special 2 -->
+                <div class="special-card bg-white relative" data-category="europe luxury">
+                    <div class="offer-tag">EXCLUSIVE</div>
+                    <img src="Valentine's Day.jpg" alt="Chic Parisian apartment balcony with Eiffel Tower view and breakfast spread" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Paris Romance Package</h3>
+                        <p class="text-gray-600 mb-4">7-day intimate Paris getaway with boutique hotel, Seine cruise, and private photographer.</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="line-through text-gray-500">R2,899</span>
+                                <span class="text-2xl font-bold text-red-600 ml-2">R2,299</span>
+                                <span class="block text-sm text-gray-600">Book by June 30</span>
+                            </div>
+                            <button class="view-btn bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded" data-id="2">View Details</button>
+                        </div>
+                    </div>
+                    <div class="discount-badge">15% OFF</div>
+                </div>
+
+                <!-- Special 3 -->
+                <div class="special-card bg-white relative" data-category="asia">
+                    <img src="Bangkok _ Thailand.jpg" alt="Vibrant Bangkok street market scene with colorful lanterns and food stalls" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Thailand Adventure</h3>
+                        <p class="text-gray-600 mb-4">10-day exploration through Bangkok, Chiang Mai, and tropical islands with local guides.</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="line-through text-gray-500">R1,799</span>
+                                <span class="text-2xl font-bold text-red-600 ml-2">R1,499</span>
+                                <span class="block text-sm text-gray-600">Includes domestic flights</span>
+                            </div>
+                            <button class="view-btn bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded" data-id="3">View Details</button>
+                        </div>
+                    </div>
+                    <div class="discount-badge">17% OFF</div>
+                </div>
+
+                <!-- Special 4 -->
+                <div class="special-card bg-white relative" data-category="africa">
+                    <div class="offer-tag">LAST MINUTE</div>
+                    <img src="Victoria & Alfred Waterfront - Cape Town.jpg" alt="Cape Town waterfront with Table Mountain backdrop and luxury yachts" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Cape Town Highlights</h3>
+                        <p class="text-gray-600 mb-4">6-day curated experience including Robben Island, wine tours, and cableway tickets.</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="line-through text-gray-500">R1,599</span>
+                                <span class="text-2xl font-bold text-red-600 ml-2">R1,199</span>
+                                <span class="block text-sm text-gray-600">Departures in July</span>
+                            </div>
+                            <button class="view-btn bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded" data-id="4">View Details</button>
+                        </div>
+                    </div>
+                    <div class="discount-badge">25% OFF</div>
+                </div>
+
+                <!-- Special 5 -->
+                <div class="special-card bg-white relative" data-category="europe">
+                    <img src="Mykonos, Greece 🇬🇷.jpg" alt="Idyllic Greek island with whitewashed buildings and turquoise Aegean waters" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Greek Island Hopping</h3>
+                        <p class="text-gray-600 mb-4">9-day island adventure including Santorini, Mykonos, and Crete with ferry transfers.</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="line-through text-gray-500">R2,299</span>
+                                <span class="text-2xl font-bold text-red-600 ml-2">R1,999</span>
+                                <span class="block text-sm text-gray-600">Ocean view rooms</span>
+                            </div>
+                            <button class="view-btn bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded" data-id="5">View Details</button>
+                        </div>
+                    </div>
+                    <div class="discount-badge">13% OFF</div>
+                </div>
+
+                <!-- Special 6 -->
+                <div class="special-card bg-white relative" data-category="luxury asia">
+                    <div class="offer-tag">PREMIUM</div>
+                    <img src="Maldives Islands.jpg" alt="Overwater luxury villa in Maldives with private pool and crystal clear lagoon" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Maldives Paradise</h3>
+                        <p class="text-gray-600 mb-4">7-night all-inclusive stay with seaplane transfers, spa credits, and snorkeling tours.</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="line-through text-gray-500">R4,599</span>
+                                <span class="text-2xl font-bold text-red-600 ml-2">R3,999</span>
+                                <span class="block text-sm text-gray-600">Complimentary upgrades</span>
+                            </div>
+                            <button class="view-btn bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded" data-id="6">View Details</button>
+                        </div>
+                    </div>
+                    <div class="discount-badge">15% OFF</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="bg-blue-600 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4">Get the Best Deals First</h2>
+            <p class="max-w-2xl mx-auto mb-8">Subscribe to our newsletter and be the first to know about exclusive offers and new destinations.</p>
+            <div class="max-w-md mx-auto flex">
+                <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-l focus:outline-none text-gray-900">
+                <button class="bg-blue-800 hover:bg-blue-900 px-6 py-3 rounded-r font-semibold transition duration-200">Subscribe</button>
+            </div>
+            <p class="mt-4 text-sm opacity-80">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <span class="text-xl font-bold">Cape Horizon</span>
+                    </div>
+                    <p class="text-gray-400">Curating extraordinary travel experiences since 2012.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Destinations</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Africa</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Europe</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Asia</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Americas</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Oceania</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Press</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Booking Terms</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Accessibility</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">+27 21 555 1234</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Cape Horizon Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Special Offer Modal -->
+    <div class="modal fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 invisible transition-all duration-300 z-50" id="offer-modal">
+        <div class="bg-white rounded-lg max-w-2xl w-full mx-4 overflow-hidden">
+            <div class="relative">
+                <img src="https://placehold.co/800x500" alt="Featured destination image showcasing the special offer details" class="w-full h-64 object-cover" id="modal-image">
+                <button class="absolute top-4 right-4 bg-white rounded-full p-2 shadow-md" id="close-modal">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl font-bold mb-2" id="modal-title">Package Title</h3>
+                <div class="flex items-center mb-4">
+                    <div class="mr-4">
+                        <span class="line-through text-gray-500" id="modal-original-price">R0</span>
+                        <span class="text-2xl font-bold text-red-600 ml-2" id="modal-discount-price">R0</span>
+                    </div>
+                    <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-semibold" id="modal-discount">0% OFF</span>
+                </div>
+                <p class="text-gray-600 mb-6" id="modal-description">Package description goes here.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h4 class="font-bold mb-2">Package Inclusions</h4>
+                        <ul class="list-disc pl-5 space-y-1">
+                            <li id="inclusion1">Inclusion 1</li>
+                            <li id="inclusion2">Inclusion 2</li>
+                            <li id="inclusion3">Inclusion 3</li>
+                            <li id="inclusion4">Inclusion 4</li>
+                            <li id="inclusion5">Inclusion 5</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">Booking Details</h4>
+                        <ul class="space-y-2">
+                            <li><strong>Duration:</strong> <span id="modal-duration">0 days</span></li>
+                            <li><strong>Valid Until:</strong> <span id="modal-valid">date</span></li>
+                            <li><strong>Destinations:</strong> <span id="modal-destinations">locations</span></li>
+                            <li><strong>Tour Type:</strong> <span id="modal-type">type</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-semibold flex-grow md:flex-grow-0">Book Now</button>
+                    <button class="border border-blue-600 text-blue-600 hover:bg-blue-50 px-6 py-3 rounded-md font-semibold flex-grow md:flex-grow-0">Save for Later</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Filter functionality
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    btn.classList.remove('active', 'bg-blue-600', 'text-white');
+                    btn.classList.add('bg-gray-200', 'hover:bg-gray-300');
+                });
+                
+                // Add active class to clicked button
+                button.classList.add('active', 'bg-blue-600', 'text-white');
+                button.classList.remove('bg-gray-200', 'hover:bg-gray-300');
+                
+                const filterValue = button.dataset.filter;
+                const cards = document.querySelectorAll('.special-card');
+                
+                cards.forEach(card => {
+                    if (filterValue === 'all' || card.dataset.category.includes(filterValue)) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Modal functionality
+        const modal = document.getElementById('offer-modal');
+        const closeBtn = document.getElementById('close-modal');
+        const viewBtns = document.querySelectorAll('.view-btn');
+        
+        // Package details data
+        const packages = {
+            1: {
+                title: "Safari Luxury Escape",
+                originalPrice: "R3,499",
+                discountPrice: "R2,799",
+                discount: "20% OFF",
+                description: "Experience the wild beauty of Kenya with our 5-day premium safari package that brings you face-to-face with Africa's majestic wildlife while pampering you with luxury accommodations and services.",
+                inclusions: [
+                    "Private safari guide throughout your journey",
+                    "Luxury tented camp with panoramic views",
+                    "Daily gourmet meals with sunset cocktails",
+                    "Game drives in private 4x4 vehicle",
+                    "Hot air balloon ride over the Mara"
+                ],
+                duration: "5 days / 4 nights",
+                valid: "January 15, 2024",
+                destinations: "Masai Mara, Lake Nakuru",
+                type: "Luxury Safari",
+                image: "https://placehold.co/800x500"
+            },
+            2: {
+                title: "Paris Romance Package",
+                originalPrice: "R2,899",
+                discountPrice: "R2,299",
+                discount: "15% OFF",
+                description: "Fall in love with the City of Lights through our carefully crafted romantic itinerary designed for couples looking to experience Paris's most charming spots with exclusive perks.",
+                inclusions: [
+                    "Boutique hotel in Saint-Germain-des-Prés",
+                    "Private Seine River dinner cruise",
+                    "Professional couple's photoshoot",
+                    "Skip-the-line Louvre and Eiffel tickets",
+                    "Champagne breakfast in bed"
+                ],
+                duration: "7 days / 6 nights",
+                valid: "June 30, 2024",
+                destinations: "Paris",
+                type: "Romantic Getaway",
+                image: "https://placehold.co/800x500"
+            },
+            3: {
+                title: "Thailand Adventure",
+                originalPrice: "R1,799",
+                discountPrice: "R1,499",
+                discount: "17% OFF",
+                description: "From Bangkok's bustling streets to Chiang Mai's mountain temples and southern paradise islands, this comprehensive tour shows you Thailand's diverse wonders.",
+                inclusions: [
+                    "All domestic flights included",
+                    "Local English-speaking guides",
+                    "Elephant sanctuary visit",
+                    "Island-hopping speedboat tour",
+                    "10 breakfasts, 4 dinners"
+                ],
+                duration: "10 days / 9 nights",
+                valid: "December 31, 2023",
+                destinations: "Bangkok, Chiang Mai, Phuket",
+                type: "Cultural Adventure",
+                image: "https://placehold.co/800x500"
+            },
+            4: {
+                title: "Cape Town Highlights",
+                originalPrice: "R1,599",
+                discountPrice: "R1,199",
+                discount: "25% OFF",
+                description: "Discover why Cape Town consistently ranks among the world's best cities with this curated tour hitting all the highlights from Table Mountain to the Cape Peninsula.",
+                inclusions: [
+                    "Robben Island tour",
+                    "Cableway tickets for Table Mountain",
+                    "Cape Peninsula day tour",
+                    "Winelands experience with tastings",
+                    "Waterfront hotel accommodation"
+                ],
+                duration: "6 days / 5 nights",
+                valid: "July 31, 2024",
+                destinations: "Cape Town",
+                type: "City Exploration",
+                image: "https://placehold.co/800x500"
+            },
+            5: {
+                title: "Greek Island Hopping",
+                originalPrice: "R2,299",
+                discountPrice: "R1,999",
+                discount: "13% OFF",
+                description: "Sail through the crystalline waters of the Aegean, exploring three of Greece's most breathtaking islands with this carefully planned island-hopping adventure.",
+                inclusions: [
+                    "All ferry transfers between islands",
+                    "Ocean view accommodations",
+                    "Guided tours of historic sites",
+                    "Traditional Greek cooking class",
+                    "Santorini sunset cruise"
+                ],
+                duration: "9 days / 8 nights",
+                valid: "September 30, 2024",
+                destinations: "Santorini, Mykonos, Crete",
+                type: "Island Adventure",
+                image: "https://placehold.co/800x500"
+            },
+            6: {
+                title: "Maldives Paradise",
+                originalPrice: "R4,599",
+                discountPrice: "R3,999",
+                discount: "15% OFF",
+                description: "Experience ultimate luxury at this breathtaking overwater villa resort where turquoise waters meet white sand beaches in a picture-perfect tropical setting.",
+                inclusions: [
+                    "Seaplane airport transfers",
+                    "Overwater villa with private pool",
+                    "All meals and premium drinks",
+                    "R300 spa credit per couple",
+                    "Daily snorkeling excursions"
+                ],
+                duration: "7 days / 7 nights",
+                valid: "August 31, 2024",
+                destinations: "North Malé Atoll",
+                type: "Luxury Beach Retreat",
+                image: "https://placehold.co/800x500"
+            }
+        };
+        
+        // Show modal with package details
+        viewBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const packageId = btn.dataset.id;
+                const packageData = packages[packageId];
+                
+                document.getElementById('modal-title').textContent = packageData.title;
+                document.getElementById('modal-original-price').textContent = packageData.originalPrice;
+                document.getElementById('modal-discount-price').textContent = packageData.discountPrice;
+                document.getElementById('modal-discount').textContent = packageData.discount;
+                document.getElementById('modal-description').textContent = packageData.description;
+                document.getElementById('modal-duration').textContent = packageData.duration;
+                document.getElementById('modal-valid').textContent = packageData.valid;
+                document.getElementById('modal-destinations').textContent = packageData.destinations;
+                document.getElementById('modal-type').textContent = packageData.type;
+                document.getElementById('modal-image').src = packageData.image;
+                
+                // Update inclusions
+                for (let i = 1; i <= 5; i++) {
+                    const inclusionElement = document.getElementById(`inclusion${i}`);
+                    inclusionElement.textContent = packageData.inclusions[i - 1] || '';
+                    inclusionElement.style.display = packageData.inclusions[i - 1] ? 'list-item' : 'none';
+                }
+                
+                modal.classList.add('active');
+            });
+        });
+        
+        // Close modal
+        closeBtn.addEventListener('click', () => {
+            modal.classList.remove('active');
+        });
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

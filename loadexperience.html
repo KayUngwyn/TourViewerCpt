@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cape Horizon | Landmark Experiences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #003d66 0%, #006994 50%, #0096c7 100%);
+        }
+        
+        .region-card {
+            transition: all 0.3s ease;
+        }
+        
+        .region-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        footer {
+            background: linear-gradient(135deg, #003d66 0%, #006994 100%);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-xl font-bold text-[#003d66]">Cape Horizon</span>
+                    </div>
+                    <div class="hidden md:ml-6 md:flex md:space-x-8">
+                        <a href="index.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Home
+                        </a>
+                        <a href="explore.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Experiences
+                        </a>
+                        <a href="regions.html" class="border-[#003d66] text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Regions
+                        </a>
+                        <a href="aboutUs.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            About Us
+                        </a>
+                        <a href="contact.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Contact
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center">
+                   
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[#003d66]">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden mobile-menu md:hidden">
+            <div class="pt-2 pb-3 space-y-1">
+                <a href="index.html" class="bg-[#003d66] text-white block pl-3 pr-4 py-2 border-l-4 border-[#003d66] text-base font-medium">Home</a>
+                <a href="explore.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Experiences</a>
+                <a href="regions.html" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Regions</a>
+                <a href="#" class="border-transparent text-gray-600 hover:bg-gradient-to-r hover:from-[#003d66] hover:to-[#006994] hover:text-white block pl-3 pr-4 py-2 border-l-4 text-base font-medium">About Us</a>
+                <a href="#" class="border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <div class="text-center">
+                <h1 class="text-4xl tracking-tight font-extrabold sm:text-5xl md:text-6xl">
+                    Cape Town's Iconic Landmarks
+                </h1>
+                <p class="mt-3 max-w-md mx-auto text-base text-gray-200 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl">
+                    Experience the most famous landmarks with our expert-guided tours.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Regions Grid -->
+    <div class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3" id="experience-container">
+                <!-- Experience 1 -->
+                <div class="region-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1c78f32a-fa80-464c-b3b1-4faa1e86caeb.png" alt="Table Mountain Cable Car" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Table Mountain Cable Car</h3>
+                        <p class="mt-3 text-base text-gray-500">360° rotating cable car ride to the top of this iconic flat-topped mountain.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-xl font-bold text-[#003d66]">From R450</span>
+                            <button class="px-4 py-2 bg-[#003d66] text-white text-sm font-medium rounded-md hover:bg-[#002b48] transition duration-300">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience 2 -->
+                <div class="region-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/51594d61-3eb8-42d7-90e7-dc46f0be8781.png" alt="Robben Island Tour" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Robben Island Tour</h3>
+                        <p class="mt-3 text-base text-gray-500">Visit Nelson Mandela's prison cell with former political prisoners as guides.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-xl font-bold text-[#003d66]">From R600</span>
+                            <button class="px-4 py-2 bg-[#003d66] text-white text-sm font-medium rounded-md hover:bg-[#002b48] transition duration-300">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Region 3 -->
+                <div class="region-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d29ac321-255e-4c0b-80d8-727a8ca11e12.png" alt="Franschhoek" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Franschhoek</h3>
+                        <p class="mt-3 text-base text-gray-500">A picturesque town known for its French heritage and world-class wineries.</p>
+                        <div class="mt-4">
+                            <a href="explore.html" class="text-[#003d66] hover:underline">Explore Experiences in Franschhoek</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Region 4 -->
+                <div class="region-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8a49771e-45ff-42e0-bf75-83a7447c1f29.png" alt="Hermanus" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Hermanus</h3>
+                        <p class="mt-3 text-base text-gray-500">Known for its whale watching and stunning coastal scenery.</p>
+                        <div class="mt-4">
+                            <a href="explore.html" class="text-[#003d66] hover:underline">Explore Experiences in Hermanus</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Region 5 -->
+                <div class="region-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5d12351f-9b49-479c-9361-79ee7ed0d73a.png" alt="West Coast" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">West Coast</h3>
+                        <p class="mt-3 text-base text-gray-500">Famous for its wildflowers, fishing villages, and beautiful beaches.</p>
+                        <div class="mt-4">
+                            <a href="explore.html" class="text-[#003d66] hover:underline">Explore Experiences in West Coast</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Region 6 -->
+                <div class="region-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/75a44dea-bb6b-456f-9269-53f3e8c12236.png" alt="Overberg" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Overberg</h3>
+                        <p class="mt-3 text-base text-gray-500">A region known for its scenic beauty, outdoor activities, and charming towns.</p>
+                        <div class="mt-4">
+                            <a href="explore.html" class="text-[#003d66] hover:underline">Explore Experiences in Overberg</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-[#003d66] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Cape Horizon</h3>
+                    <p class="text-sm text-gray-300">
+                        Creating unforgettable Cape Town experiences since 2010.
+                    </p>
+                    <div class="mt-4 flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">Home</a></li>
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">Experiences</a></li>
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">Regions</a></li>
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">Special Offers</a></li>
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">Gift Cards</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">Contact Us</a></li>
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">Booking Terms</a></li>
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-sm text-gray-300 hover:text-white">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Contact</h3>
+                    <address class="text-sm text-gray-300 not-italic">
+                        <p>12 Kloof Street</p>
+                        <p>Gardens, Cape Town</p>
+                        <p class="mt-2">+27 21 123 4567</p>
+                        <p>info@capehorizon.com</p>
+                    </address>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-[#006994] text-center text-sm text-gray-300">
+                <p>&copy; 2025 Cape Horizon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Load more experiences functionality
+        document.getElementById('load-more-btn').addEventListener('click', function() {
+            const container = document.getElementById('experience-container');
+            
+            // In a real implementation, this would fetch from an API
+            // Here we're just simulating with more card HTML
+            container.innerHTML += `
+                <div class="region-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/254aeb25-de1a-43cd-b8d3-559b4e85a2d9.png" alt="Cape Point Nature Reserve" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Cape Point Tour</h3>
+                        <p class="mt-3 text-base text-gray-500">Visit the dramatic meeting point of two oceans at Africa's southwestern tip.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-xl font-bold text-[#003d66]">From R850</span>
+                            <button class="px-4 py-2 bg-[#003d66] text-white text-sm font-medium rounded-md hover:bg-[#002b48] transition duration-300">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cape Horizon | Discover Western Cape</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #003d66 0%, #006994 50%, #0096c7 100%);
+        }
+        
+        .destination-card {
+            transition: all 0.3s ease;
+        }
+        
+        .destination-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: scale(1.02);
+        }
+        
+        footer {
+            background: linear-gradient(135deg, #003d66 0%, #006994 100%);
+        }
+        
+        .mobile-menu {
+            transition: all 0.3s ease;
+        }
+        
+        .local-flair {
+            background-color: #e4f1f9;
+        }
+        
+        .fynbos-accent {
+            color: #a2006d;
+        }
+        
+        /* Animation for special offers */
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        video {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  display: block;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-xl font-bold text-[#003d66]">Cape Horizon</span>
+                    </div>
+                    <div class="hidden md:ml-6 md:flex md:space-x-8">
+                        <a href="#" class="border-[#003d66] text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Home
+                        </a>
+                        <a href="regions.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Regions
+                        </a>
+                        <a href="loadexperience.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Experiences
+                        </a>
+                        <a href="aboutUs.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            About Us
+                        </a>
+                        <a href="contact.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Contact
+                        </a>
+
+
+                        <a href="book.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Book Experience
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center">
+  <button
+    onclick="window.location.href='Login/SignUp.html'"
+    class="bg-[#003d66] text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-[#002b48] transition duration-300"
+  >
+    Login/Sign Up
+  </button>
+</div>
+
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[#003d66]">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden mobile-menu md:hidden">
+            
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+                <div class="px-4 sm:px-0 sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left lg:flex lg:items-center">
+                    <div>
+                        <h1 class="text-4xl tracking-tight font-extrabold sm:text-5xl md:text-6xl">
+                            <span class="block">Discover</span>
+                            <span class="block text-[#c4e3f7]">Cape Town & The Cape</span>
+                        </h1>
+                        <p class="mt-3 text-base text-gray-200 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                            Explore the breathtaking landscapes, rich culture, and unique experiences of South Africa's Western Cape.
+                        </p>
+                        <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
+                            <div class="rounded-md shadow">
+                                <a href="exploreExperience.html" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-[#003d66] bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10">
+                                    Explore Experiences
+                                </a>
+                            </div>
+                            <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
+                                <a href="ourspecials.html" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-[#006994] hover:bg-opacity-80 md:py-4 md:text-lg md:px-10">
+                                    Our Specials
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-16 lg:mt-0 lg:col-span-6">
+  <div class="relative mx-auto w-full rounded-lg shadow-lg overflow-hidden">
+    <video 
+      class="w-full" 
+      autoplay 
+      muted 
+      loop 
+      playsinline
+      style="object-fit: cover; height: 100%; width: 100%; display: block;"
+    >
+      <source src="856171-hd_1920_1080_30fps.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-t from-[#003d66] via-transparent to-transparent"></div>
+  </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Signature Experiences -->
+    <div class="py-16 local-flair">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">Signature Cape Town Experiences</h2>
+                <p class="mt-4 text-xl text-gray-600">Handcrafted tours showcasing the best of the Cape</p>
+            </div>
+            
+            <div class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                <!-- Experience Card 1 -->
+                <div class="destination-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="Table Mountain Sunrise.jpg" alt="Cable car ascending to the top of Table Mountain with panoramic views of Cape Town below" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center">
+                            <span class="text-sm font-medium fynbos-accent">Iconic</span>
+                            <span class="ml-2 text-sm text-gray-500">Half Day</span>
+                        </div>
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Table Mountain Summit</h3>
+                        <p class="mt-3 text-base text-gray-500">Take a cable car to the top of our flat-topped wonder with 360° views of the city, ocean, and mountain ranges.</p>
+                        <div class="mt-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <svg class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                                </svg>
+                                Table Mountain National Park
+                            </div>
+                            <div class="mt-2 flex items-center justify-between">
+                                <span class="text-xl font-bold text-[#003d66]">From R650</span>
+                                <button class="px-4 py-2 bg-[#003d66] text-white text-sm font-medium rounded-md hover:bg-[#002b48] transition duration-300">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience Card 2 -->
+                <div class="destination-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="_hops on a flight tomorrow_.jpg" alt="Cape Peninsula scenic drive with ocean cliffs and winding coastal road under clear blue skies" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center">
+                            <span class="text-sm font-medium fynbos-accent">Scenic</span>
+                            <span class="ml-2 text-sm text-gray-500">Full Day</span>
+                        </div>
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Cape Peninsula Tour</h3>
+                        <p class="mt-3 text-base text-gray-500">Discover dramatic cliffs, penguin colonies, and the meeting point of two oceans at Cape Point Nature Reserve.</p>
+                        <div class="mt-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <svg class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                                </svg>
+                                Cape Point
+                            </div>
+                            <div class="mt-2 flex items-center justify-between">
+                                <span class="text-xl font-bold text-[#003d66]">From R1,200</span>
+                                <button class="px-4 py-2 bg-[#003d66] text-white text-sm font-medium rounded-md hover:bg-[#002b48] transition duration-300">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience Card 3 -->
+                <div class="destination-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="relative pb-48 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="Experience Cape Town the Way Locals Do!.jpg" alt="Colorful boats in Kalk Bay Harbour with fishermen working and seabirds flying overhead" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center">
+                            <span class="text-sm font-medium fynbos-accent">Cultural</span>
+                            <span class="ml-2 text-sm text-gray-500">5 Hours</span>
+                        </div>
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Kalk Bay & Cape Malay Cooking</h3>
+                        <p class="mt-3 text-base text-gray-500">Explore the charming fishing village, then learn to cook traditional Cape Malay dishes in Bo-Kaap.</p>
+                        <div class="mt-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <svg class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                                </svg>
+                                Kalk Bay & Bo-Kaap
+                            </div>
+                            <div class="mt-2 flex items-center justify-between">
+                                <span class="text-xl font-bold text-[#003d66]">From R950</span>
+                                <button class="px-4 py-2 bg-[#003d66] text-white text-sm font-medium rounded-md hover:bg-[#002b48] transition duration-300">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 grid gap-8 md:grid-cols-2">
+                <!-- Wine Tour Experience -->
+                <div class="destination-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="relative pb-64 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="Absolute Best Wine Farms in Stellenbosch _ Two Wandering Soles.jpg" alt="Vineyard in Stellenbosch with mountains in background, rows of grapevines and white farmhouse" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center">
+                            <span class="text-sm font-medium fynbos-accent">Gourmet</span>
+                            <span class="ml-2 text-sm text-gray-500">Full Day</span>
+                        </div>
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Winelands Explorer</h3>
+                        <p class="mt-3 text-base text-gray-500">Sample world-class wines across Stellenbosch, Franschhoek, and Paarl with gourmet food pairings.</p>
+                        <div class="mt-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <svg class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                                </svg>
+                                Stellenbosch, Franschhoek & Paarl
+                            </div>
+                            <div class="mt-2 flex items-center justify-between">
+                                <span class="text-xl font-bold text-[#003d66]">From R1,450</span>
+                                <button class="px-4 py-2 bg-[#003d66] text-white text-sm font-medium rounded-md hover:bg-[#002b48] transition duration-300">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Whale Watching Experience -->
+                <div class="destination-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="relative pb-64 overflow-hidden">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="Whale watching in Norway _ Best places and time to see them + pricing.jpg" alt="Southern Right Whale breaching in Walker Bay with cliffs in background under golden light" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center">
+                            <span class="text-sm font-medium fynbos-accent">Wildlife</span>
+                            <span class="ml-2 text-sm text-gray-500">Seasonal</span>
+                        </div>
+                        <h3 class="mt-2 text-xl font-semibold text-gray-900">Whale Watching Safari</h3>
+                        <p class="mt-3 text-base text-gray-500">Witness southern right whales (July-Nov) from Hermanus cliffs or by boat, with marine experts.</p>
+                        <div class="mt-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <svg class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                                </svg>
+                                Hermanus & Walker Bay
+                            </div>
+                            <div class="mt-2 flex items-center justify-between">
+                                <span class="text-xl font-bold text-[#003d66]">From R850</span>
+                                <button class="px-4 py-2 bg-[#003d66] text-white text-sm font-medium rounded-md hover:bg-[#002b48] transition duration-300">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Special Offers Section -->
+    <div class="py-16 bg-[#003d66] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold sm:text-4xl">Current Special Offers</h2>
+                <p class="mt-4 text-xl text-gray-200">Limited-time deals for your Cape adventure</p>
+            </div>
+            
+            <div class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                <!-- Special Offer 1 -->
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden pulse-animation">
+                    <div class="px-6 py-8 text-center">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-[#006994] text-white rounded-full mb-4">
+                            <span class="text-xl font-bold">20%</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Cape Town Explorer Package</h3>
+                        <p class="text-gray-600 mb-6">
+                            3-day guided tour including Table Mountain, Robben Island, and Cape Peninsula
+                        </p>
+                        <div class="bg-gray-100 p-4 rounded-lg mb-6">
+                            <span class="block text-2xl font-bold text-[#003d66]">R3,999</span>
+                            <span class="block text-sm text-gray-500 line-through">R4,999</span>
+                        </div>
+                        <button class="w-full bg-[#003d66] hover:bg-[#002b48] text-white font-bold py-2 px-4 rounded-md transition duration-300">
+                            Book Now
+                        </button>
+                        <p class="mt-3 text-xs text-gray-500">Valid until 30 November 2025</p>
+                    </div>
+                </div>
+                
+                <!-- Special Offer 2 -->
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+                    <div class="px-6 py-8 text-center">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-[#a2006d] text-white rounded-full mb-4">
+                            <span class="text-xl font-bold">15%</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Winelands Weekend</h3>
+                        <p class="text-gray-600 mb-6">
+                            2-day tour of Stellenbosch & Franschhoek with wine tastings and gourmet meals
+                        </p>
+                        <div class="bg-gray-100 p-4 rounded-lg mb-6">
+                            <span class="block text-2xl font-bold text-[#003d66]">R2,550</span>
+                            <span class="block text-sm text-gray-500 line-through">R3,000</span>
+                        </div>
+                        <button class="w-full bg-[#003d66] hover:bg-[#002b48] text-white font-bold py-2 px-4 rounded-md transition duration-300">
+                            Book Now
+                        </button>
+                        <p class="mt-3 text-xs text-gray-500">Valid until 15 December 2025</p>
+                    </div>
+                </div>
+                
+                <!-- Special Offer 3 -->
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+                    <div class="px-6 py-8 text-center">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-[#00a896] text-white rounded-full mb-4">
+                            <span class="text-xl font-bold">10%</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Whale Watching Experience</h3>
+                        <p class="text-gray-600 mb-6">
+                            Full-day Hermanus tour with marine biologist guide and coastal walk
+                        </p>
+                        <div class="bg-gray-100 p-4 rounded-lg mb-6">
+                            <span class="block text-2xl font-bold text-[#003d66]">R1,350</span>
+                            <span class="block text-sm text-gray-500 line-through">R1,500</span>
+                        </div>
+                        <button class="w-full bg-[#003d66] hover:bg-[#002b48] text-white font-bold py-2 px-4 rounded-md transition duration-300">
+                            Book Now
+                        </button>
+                        <p class="mt-3 text-xs text-gray-500">Valid for August-November 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cape Regions Section -->
+    <div class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">Explore the Cape Regions</h2>
+                <p class="mt-4 text-xl text-gray-600">From mountain ranges to coastal hamlets</p>
+            </div>
+            
+            <div class="mt-12 grid gap-6 md:grid-cols-3 lg:grid-cols-5">
+                <div class="text-center" onclick="showRegion('capetown')">
+                    <div class="mx-auto h-20 w-20 rounded-full flex items-center justify-center bg-[#003d66] text-white cursor-pointer hover:bg-[#002b48] transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 text-lg font-medium text-gray-900">Cape Town</h3>
+                    <p class="mt-1 text-sm text-gray-500">The Mother City</p>
+                </div>
+                
+                <div class="text-center" onclick="showRegion('stellenbosch')">
+                    <div class="mx-auto h-20 w-20 rounded-full flex items-center justify-center bg-[#006994] text-white cursor-pointer hover:bg-[#005577] transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18v4H3V4z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 text-lg font-medium text-gray-900">Stellenbosch</h3>
+                    <p class="mt-1 text-sm text-gray-500">The Winelands</p>
+                </div>
+                
+                <div class="text-center" onclick="showRegion('franschhoek')">
+                    <div class="mx-auto h-20 w-20 rounded-full flex items-center justify-center bg-[#0096c7] text-white cursor-pointer hover:bg-[#007da5] transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 text-lg font-medium text-gray-900">Franschhoek</h3>
+                    <p class="mt-1 text-sm text-gray-500">French Heritage</p>
+                </div>
+                
+                <div class="text-center" onclick="showRegion('hermanus')">
+                    <div class="mx-auto h-20 w-20 rounded-full flex items-center justify-center bg-[#a2006d] text-white cursor-pointer hover:bg-[#85005a] transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 text-lg font-medium text-gray-900">Hermanus</h3>
+                    <p class="mt-1 text-sm text-gray-500">Whale Coast</p>
+                </div>
+                
+                <div class="text-center" onclick="showRegion('westcoast')">
+                    <div class="mx-auto h-20 w-20 rounded-full flex items-center justify-center bg-[#00a896] text-white cursor-pointer hover:bg-[#008f7e] transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 text-lg font-medium text-gray-900">West Coast</h3>
+                    <p class="mt-1 text-sm text-gray-500">Flowers & Fishing</p>
+                </div>
+            </div>
+            
+            <!-- Region Details (initially hidden) -->
+            <div id="region-details" class="hidden mt-8 border-t border-gray-200 pt-8">
+                <div class="flex flex-col md:flex-row">
+                    <div class="md:w-1/3">
+                        <img id="region-image" class="w-full h-64 object-cover rounded-lg shadow-md" src="https://placehold.co/500x300" alt="Selected region image">
+                    </div>
+                    <div class="md:w-2/3 md:pl-8 mt-4 md:mt-0">
+                        <h3 id="region-name" class="text-2xl font-bold text-gray-900"></h3>
+                        <p id="region-description" class="mt-2 text-gray-600"></p>
+                        <div id="region-highlights" class="mt-4">
+                            <h4 class="text-lg font-medium text-gray-900">Highlights</h4>
+                            <ul class="mt-2 list-disc pl-5 text-gray-600"></ul>
+                        </div>
+                        <button id="region-tours-btn" class="mt-4 px-4 py-2 bg-[#003d66] text-white text-sm font-medium rounded-md hover:bg-[#002b48] transition duration-300">
+                            View Tours
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">What Our Travelers Say</h2>
+                <p class="mt-4 text-xl text-gray-600">Hear from those who've discovered the Cape with us</p>
+            </div>
+            
+            <div class="mt-12 grid gap-8 md:grid-cols-3">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-12 w-12 rounded-full" src="OIP1.jpg" alt="Portrait of Sarah Johnson smiling with Table Mountain visible in background" />
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Sarah Johnson</h3>
+                            <div class="flex mt-1">
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <blockquote class="mt-5 text-gray-600">
+                        <p>"The Cape Peninsula tour was breathtaking! Our guide knew all the hidden gems and made the day unforgettable. Seeing the penguins at Boulders Beach was a highlight."</p>
+                    </blockquote>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-12 w-12 rounded-full" src="OIP.jpg" alt="Portrait of Thomas Chen holding wine glass in vineyard with mountains behind" />
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Thomas Chen</h3>
+                            <div class="flex mt-1">
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />   
+                                  </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <blockquote class="mt-5 text-gray-600">
+                        <p>""What an incredible experience exploring the Cape Peninsula! Our guide went above and beyond, taking us to spots off the beaten path that we never would’ve found on our own. Watching the penguins waddle around Boulders Beach was pure magic — definitely a moment to remember."</p>
+                    </blockquote>
+                </div>                 
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-12 w-12 rounded-full" src="25982c2af2cca84c831a37dedfd15c66.png" alt="Portrait of Maria Rodriguez pointing at whale tail in ocean from cliff viewpoint" />
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Maria Rodriguez</h3>
+                            <div class="flex mt-1">
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <blockquote class="mt-5 text-gray-600">
+                        <p>"The Cape Peninsula tour was absolutely stunning! Our guide took us off the beaten path to some incredible hidden spots, making the experience truly memorable. A standout moment was watching the penguins at Boulders Beach"</p>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="py-6 bg-[#003d66] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm">&copy; 2025 Cape Horizon. All rights reserved.</p>
+            <div class="mt-4">
+                <a href="#" class="text-white hover:text-gray-300">Privacy Policy</a>
+                <span class="mx-2">|</span>
+                <a href="#" class="text-white hover:text-gray-300">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+        <script>
+        // JavaScript for handling region display
+        function showRegion(region) {
+            const regionDetails = document.getElementById('region-details');
+            const regionName = document.getElementById('region-name');
+            const regionDescription = document.getElementById('region-description');
+            const regionImage = document.getElementById('region-image');
+            const regionHighlights = document.getElementById('region-highlights');
+            if (region === 'capetown') {
+                regionName.innerText = 'Cape Town';
+                regionDescription.innerText = 'Cape Town is known for its stunning landscapes, vibrant culture, and rich history. Explore the iconic Table Mountain, beautiful beaches, and the bustling V&A Waterfront.';
+                regionImage.src = 'cape-town-south-africa.jpg';
+                regionHighlights.innerHTML = '<li>Table Mountain</li><li>Robben Island</li><li>V&A Waterfront</li>';
+            } else if (region === 'stellenbosch') {
+                regionName.innerText = 'Stellenbosch';
+                regionDescription.innerText = 'Stellenbosch is the heart of South Africa’s wine country, known for its beautiful vineyards and historic architecture. Enjoy wine tastings and gourmet dining experiences.';
+                regionImage.src = 'Stellenbosch.jpg';
+                regionHighlights.innerHTML = '<li>Wine Tastings</li><li>Gourmet Restaurants</li><li>Historic Town</li>';
+            } else if (region === 'franschhoek') {
+                regionName.innerText = 'Franschhoek';
+                regionDescription.innerText = 'Franschhoek is a picturesque town known for its French heritage and world-class wineries. Experience fine dining and stunning mountain views.';
+                regionImage.src = 'R.jpg';
+                regionHighlights.innerHTML = '<li>French Cuisine</li><li>Wine Estates</li><li>Scenic Views</li>';
+            } else if (region === 'hermanus') {
+                regionName.innerText = 'Hermanus';
+                regionDescription.innerText = 'Hermanus is famous for its whale watching opportunities. Enjoy breathtaking coastal views and a charming seaside atmosphere.';
+                regionImage.src = 'DSC_0072-01-1536x1024.jpeg';
+                regionHighlights.innerHTML = '<li>Whale Watching</li><li>Cliff Paths</li><li>Beautiful Beaches</li>';
+                } else if (region === 'westcoast') {
+                regionName.innerText = 'West Coast';
+                regionDescription.innerText = 'The West Coast is known for its stunning wildflower displays, fishing villages, and beautiful beaches. A perfect getaway for nature lovers.';
+                regionImage.src = 'Hermanus-Cliff-Path-View-2-scaled-1-2048x1536.jpg';
+                regionHighlights.innerHTML = '<li>Wildflowers</li><li>Fishing Villages</li><li>Nature Reserves</li>';
+            }
+            regionDetails.classList.remove('hidden');
+        }
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
